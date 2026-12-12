@@ -10,7 +10,6 @@ public:
     // }
     int minimumTotal(vector<vector<int>>& triangle) {
         int m = triangle.size();
-        vector<vector<int>> dp(m, vector<int> (m, -1));
         vector<int> front(triangle[m-1].size());
         for(int i = 0; i < triangle[m-1].size(); i++) {
             front[i] = triangle[m-1][i];
